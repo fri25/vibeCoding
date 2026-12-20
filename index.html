@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formation NoCode — 3 jours à Natitingou | Digi Innova Bénin</title>
+<meta name="description" content="Même sans connaître le code, apprenez à créer vos propres sites web, applications et solutions numériques. 22–24 février 2027 au siège de Digi Innova Bénin, Natitingou. 15 places, 5 000 F.">
+<meta property="og:title" content="Formation NoCode — 3 jours à Natitingou">
+<meta property="og:description" content="Créez votre site, votre application et vos outils numériques sans écrire de code. 22–24 février 2027, 15 places, 5 000 F.">
+<meta property="og:image" content="assets/affiche.jpg">
+<meta name="theme-color" content="#080338">
+<link rel="icon" href="https://digiinnovabenin.com/images/logo-digiinnova.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root{
+    --night:#080338;
+    --navy:#10056D;
+    --orange:#FE6100;
+    --orange-2:#FF8E4D;
+    --orange-d:#E55700;
+    --light:#F9FAFB;
+    --ink:#1A1A2E;
+    --muted:#6B6890;
+    --grad:linear-gradient(135deg,#FE6100,#E55700);
+    --wrap:1240px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  body{font-family:"Instrument Sans",Inter,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  .grad-text{background:linear-gradient(90deg,var(--orange),var(--orange-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .dot{color:var(--navy)}
+  .on-dark .dot{color:#fff}
+
+  /* ---------- Menu flottant ---------- */
+  .nav{position:fixed;top:16px;left:0;right:0;z-index:50;padding:0 16px}
+  .nav-shell{max-width:var(--wrap);margin:0 auto;background:#fff;border-radius:2rem;box-shadow:0 20px 50px -20px rgba(16,5,109,.25);display:flex;align-items:center;justify-content:space-between;padding:12px 14px 12px 28px}
+  .nav-logo img{height:34px;width:auto}
+  .nav-links{display:flex;gap:30px;font-weight:600;font-size:.95rem;color:var(--navy)}
+  .nav-links a:hover{color:var(--orange)}
+  .btn-nav{background:var(--navy);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:15px 24px;border-radius:1rem;transition:background .2s}
+  .btn-nav:hover{background:var(--orange)}
+
+  /* ---------- Badges ---------- */
+  .badge{display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+  .badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 3px rgba(254,97,0,.25)}
+  .badge-dark{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#D9D6F5;backdrop-filter:blur(16px)}
+  .badge-light{background:#FFF1E8;color:var(--orange)}
+
+  /* ---------- Boutons ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:1rem;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+  .btn-primary{background:var(--grad);color:#fff;padding:20px 36px;font-size:1.05rem;box-shadow:0 20px 40px -12px rgba(254,97,0,.55)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 26px 50px -12px rgba(254,97,0,.65)}
+  .btn-primary i{transition:transform .2s}
+  .btn-primary:hover i{transform:translateX(4px)}
+  .btn-glass{padding:20px 32px;font-size:.72rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(12px)}
+  .btn-glass:hover{background:rgba(255,255,255,.1)}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--night);color:#fff;position:relative;overflow:hidden;padding:170px 0 120px;min-height:90vh;display:flex;align-items:center}
+  .hero::before{content:"";position:absolute;width:700px;height:700px;right:-200px;top:-150px;background:radial-gradient(circle,rgba(16,5,109,.9),transparent 65%)}
+  .hero::after{content:"";position:absolute;width:520px;height:520px;left:-200px;bottom:-260px;background:radial-gradient(circle,rgba(254,97,0,.18),transparent 65%)}
+  .hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;width:100%}
+  .hero h1{font-weight:900;font-size:clamp(3.4rem,7.5vw,6rem);line-height:.88;letter-spacing:-.05em;margin:34px 0 36px}
+  .hero-lead{font-size:1.25rem;font-weight:500;color:rgba(255,255,255,.55);max-width:34ch}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:44px}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+  .chip{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:1rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);font-weight:600;font-size:.95rem;color:#E8E6FA}
+  .chip i{color:var(--orange)}
+
+  .visual{position:relative;padding:22px}
+  .visual-frame{border-radius:3rem;padding:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+  .visual-frame img{border-radius:2.4rem}
+  .float-icon{position:absolute;top:-6px;left:-6px;width:80px;height:80px;border-radius:1.5rem;display:grid;place-items:center;font-size:1.8rem;color:var(--orange);background:rgba(120,110,170,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.15)}
+  .float-stat{position:absolute;left:44px;bottom:-10px;display:flex;align-items:center;gap:14px;padding:12px 20px 12px 12px;border-radius:1.2rem;background:var(--navy);border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 40px -10px rgba(0,0,0,.5)}
+  .float-stat .ico{width:42px;height:42px;border-radius:.8rem;background:var(--grad);display:grid;place-items:center}
+  .float-stat small{display:block;font-size:.62rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#A9A3E0}
+  .float-stat strong{font-size:1.15rem;font-weight:800}
+  .float-round{position:absolute;right:-4px;bottom:20px;width:78px;height:78px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;background:rgba(60,50,130,.75);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.15)}
+
+  /* ---------- Sections ---------- */
+  .sec{padding:110px 0;position:relative;overflow:hidden}
+  .sec-light{background:var(--light)}
+  .sec-title{font-weight:900;font-size:clamp(2.5rem,5.5vw,4.4rem);line-height:.92;letter-spacing:-.045em;color:var(--navy);margin-top:22px}
+  .sec-intro{margin-top:24px;font-size:1.15rem;color:var(--muted);max-width:56ch}
+  .head-split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+  .head-split .sec-intro{margin-top:0}
+
+  .card{background:#fff;border:1px solid rgba(16,5,109,.06);border-radius:3rem;padding:36px;box-shadow:0 1px 3px rgba(0,0,0,.06);transition:transform .4s ease,box-shadow .4s ease}
+  .card:hover{transform:translateY(-6px);box-shadow:0 40px 80px -30px rgba(16,5,109,.22)}
+  .tile{width:58px;height:58px;border-radius:1.1rem;display:grid;place-items:center;font-size:1.35rem;color:#fff;margin-bottom:26px}
+  .tile-navy{background:var(--navy)}
+  .tile-orange{background:var(--grad)}
+  .card h3{font-size:1.3rem;font-weight:800;color:var(--navy);line-height:1.2;letter-spacing:-.01em}
+  .card p{margin-top:10px;color:var(--muted);font-size:.98rem}
+
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:64px}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px}
+  .day-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+  .day-label{font-size:.7rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+  .day-num{font-size:4.2rem;font-weight:900;line-height:.8;letter-spacing:-.05em;color:rgba(16,5,109,.08)}
+  .day ul{list-style:none;margin-top:18px;display:grid;gap:11px}
+  .day li{display:flex;gap:12px;color:var(--muted);font-size:.98rem}
+  .day li i{color:var(--orange);margin-top:8px;font-size:.45rem}
+  .day-out{margin-top:26px;padding-top:20px;border-top:1px solid rgba(16,5,109,.08);font-weight:700;color:var(--navy);font-size:.95rem;display:flex;gap:10px}
+  .day-out i{color:var(--orange);margin-top:4px}
+  .card.dark{background:var(--navy);border-color:transparent;color:#fff}
+  .card.dark h3{color:#fff}
+  .card.dark li{color:#C9C4F1}
+  .card.dark .day-num{color:rgba(255,255,255,.08)}
+  .card.dark .day-out{color:#fff;border-color:rgba(255,255,255,.12)}
+
+  .who{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+  .who-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .who-grid .card{padding:30px;border-radius:2.4rem}
+  .who-grid .tile{width:50px;height:50px;font-size:1.15rem;margin-bottom:20px}
+  .note{margin-top:34px;display:flex;gap:18px;align-items:flex-start;background:#fff;border-radius:2rem;padding:24px 26px;border:1px solid rgba(16,5,109,.06);box-shadow:0 30px 60px -30px rgba(16,5,109,.2)}
+  .note .tile{margin:0;flex:none;width:48px;height:48px;font-size:1.1rem}
+  .note strong{color:var(--navy);display:block;margin-bottom:4px}
+  .note p{color:var(--muted);font-size:.97rem}
+
+  .banner{background:linear-gradient(120deg,#FE6100,#FF8E4D);border-radius:3rem;padding:44px 52px;display:flex;align-items:center;justify-content:space-between;gap:32px;color:#fff;box-shadow:0 40px 80px -30px rgba(254,97,0,.6)}
+  .banner-left{display:flex;align-items:center;gap:26px}
+  .banner .tile{margin:0;width:68px;height:68px;font-size:1.6rem;background:var(--navy);flex:none}
+  .banner h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:900;letter-spacing:-.03em;line-height:1}
+  .banner p{opacity:.9;margin-top:8px;font-weight:500}
+  .btn-navy{background:var(--navy);color:#fff;padding:20px 32px;font-size:.75rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase;border-radius:1rem;white-space:nowrap}
+  .btn-navy:hover{background:var(--night)}
+
+  .trainer{display:grid;grid-template-columns:auto 1fr;gap:80px;align-items:center}
+  .trainer-photo{position:relative;width:300px}
+  .trainer-photo .ph{width:300px;aspect-ratio:1;border-radius:3rem;overflow:hidden;box-shadow:0 40px 80px -30px rgba(16,5,109,.4)}
+  .trainer-photo img{width:100%;height:100%;object-fit:cover;object-position:55% 56%;transform:scale(2.4);transform-origin:55% 56%}
+  .quote{position:absolute;right:-60px;bottom:-30px;max-width:230px;background:#fff;border-radius:1.6rem;padding:18px 20px;box-shadow:0 30px 60px -20px rgba(16,5,109,.3);font-style:italic;font-weight:700;color:var(--navy);font-size:.92rem;line-height:1.35}
+  .quote::before{content:"\f10d";font-family:"Font Awesome 6 Free";font-weight:900;font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:.6rem;background:var(--grad);color:#fff;font-size:.8rem;margin-bottom:10px}
+  .role{margin-top:14px;font-weight:700;color:var(--orange)}
+  .trainer p.bio{margin-top:18px;color:var(--muted);font-size:1.1rem;max-width:58ch}
+
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+  .facts .card{padding:28px;border-radius:2rem}
+  .facts small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+  .facts strong{font-size:1.15rem;color:var(--navy);line-height:1.3;display:block}
+
+  .faq{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+  .faq details{background:#fff;border:1px solid rgba(16,5,109,.06);border-radius:1.6rem;padding:0 26px}
+  .faq summary{list-style:none;cursor:pointer;padding:22px 34px 22px 0;font-weight:700;color:var(--navy);position:relative}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"\f067";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;right:0;top:50%;transform:translateY(-50%);color:var(--orange);transition:transform .25s}
+  .faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  .faq details p{padding-bottom:22px;color:var(--muted)}
+
+  .signup .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+  .steps{list-style:none;margin-top:40px;display:grid;gap:22px}
+  .steps li{display:flex;gap:16px;align-items:flex-start}
+  .steps .tile{margin:0;width:44px;height:44px;font-size:1rem;flex:none;font-weight:900;color:#fff}
+  .steps strong{display:block;color:var(--navy)}
+  .steps div span{color:var(--muted);font-size:.96rem}
+  .contact-line{margin-top:36px;display:flex;align-items:center;gap:14px;color:var(--muted)}
+  .contact-line a{color:var(--navy);font-weight:800;white-space:nowrap}
+  .contact-line .tile{margin:0;width:44px;height:44px;font-size:1.2rem;background:#25D366;flex:none}
+
+  .form-card{background:#fff;border-radius:2.5rem;padding:44px;border:1px solid rgba(16,5,109,.05);box-shadow:0 40px 100px -20px rgba(16,5,109,.14)}
+  .form-card .bar{width:40px;height:4px;border-radius:4px;background:var(--orange);margin-bottom:18px}
+  .form-card h3{font-size:1.7rem;font-weight:900;color:var(--navy);letter-spacing:-.03em}
+  .form-card .sub{color:var(--muted);font-size:.95rem;margin-top:6px}
+  form{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:20px 16px}
+  .field{display:grid;gap:8px;align-content:start}
+  .field.full{grid-column:1/-1}
+  .lbl{font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--navy)}
+  .opt{color:#A3A0C2;letter-spacing:.1em}
+  input,select,textarea{font:inherit;font-size:.98rem;color:var(--ink);background:#F7F7FB;border:1px solid rgba(16,5,109,.08);border-radius:1rem;padding:15px 18px;width:100%;transition:border-color .2s,box-shadow .2s,background .2s}
+  input::placeholder,textarea::placeholder{color:#A3A0C2}
+  textarea{min-height:100px;resize:vertical}
+  input:focus,select:focus,textarea:focus{outline:none;background:#fff;border-color:var(--orange);box-shadow:0 0 0 4px rgba(254,97,0,.12)}
+  .field.invalid input,.field.invalid select{border-color:#E02424;background:#FFF6F6}
+  .err{display:none;color:#E02424;font-size:.85rem;font-weight:600}
+  .field.invalid .err{display:block}
+  fieldset{border:0}
+  .choices{display:flex;flex-wrap:wrap;gap:10px}
+  .choice input{position:absolute;opacity:0;width:1px;height:1px}
+  .choice span{display:inline-block;padding:11px 20px;border-radius:.9rem;background:#F7F7FB;border:1px solid rgba(16,5,109,.08);font-weight:600;font-size:.95rem;cursor:pointer;color:var(--navy)}
+  .choice input:checked + span{background:var(--navy);border-color:var(--navy);color:#fff}
+  .choice input:focus-visible + span{outline:3px solid var(--orange);outline-offset:2px}
+  .consent{display:flex;gap:12px;align-items:flex-start;font-size:.92rem;color:var(--muted)}
+  .consent input{width:20px;height:20px;margin-top:2px;flex:none;accent-color:var(--orange);padding:0}
+  .submit{grid-column:1/-1;width:100%;padding:22px;font-size:.8rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+  .secure{grid-column:1/-1;text-align:center;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#A3A0C2}
+  .secure i{margin-right:6px}
+  .submit:disabled{opacity:.6;cursor:wait;transform:none}
+  .btn-outline{grid-column:1/-1;padding:16px;background:#fff;color:var(--navy);border:1px solid rgba(16,5,109,.2)}
+  .btn-outline:hover{background:#F7F7FB}
+  .pay-err{grid-column:1/-1;color:#E02424;font-weight:600;font-size:.95rem}
+  .success{grid-column:1/-1;display:none;background:#ECFDF3;border:1px solid #A6E9C0;border-radius:1.2rem;padding:18px 20px;color:#1B5E3A}
+  .success.show{display:block}
+  .success strong{display:block;margin-bottom:4px}
+  .success a{text-decoration:underline;font-weight:700}
+
+  footer{background:var(--night);padding:70px 0 40px;color:#B9B3EE}
+  .foot-panel{border-radius:3rem;background:linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,.01));border:1px solid rgba(255,255,255,.08);padding:48px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+  .foot-brand{display:flex;align-items:center;gap:14px}
+  .foot-brand .lg{width:52px;height:52px;border-radius:1rem;background:#fff;display:grid;place-items:center;padding:6px;flex:none}
+  .foot-brand strong{display:block;color:#fff;font-size:.8rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+  .foot-brand span{font-size:.85rem}
+  .foot-panel p{margin-top:22px;font-size:.95rem;max-width:36ch}
+  .foot-panel h4{font-size:.7rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--orange);margin-bottom:18px}
+  .foot-panel ul{list-style:none;display:grid;gap:12px;font-size:.95rem}
+  .foot-panel ul a:hover{color:#fff}
+  .foot-panel i{color:var(--orange);width:18px}
+  .copy{text-align:center;margin-top:30px;font-size:.85rem;color:#7D77B5}
+
+  @media (max-width:1024px){
+    .nav-links{display:none}
+    .hero .wrap,.head-split,.who,.signup .wrap{grid-template-columns:1fr}
+    .hero{padding:140px 0 90px}
+    .visual{max-width:520px;margin:0 auto}
+    .grid-4{grid-template-columns:1fr 1fr}
+    .grid-3{grid-template-columns:1fr}
+    .facts{grid-template-columns:1fr 1fr}
+    .trainer{grid-template-columns:1fr;gap:70px}
+    .foot-panel{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .nav-shell{padding:10px 10px 10px 20px}
+    .btn-nav{padding:12px 16px;font-size:.7rem}
+    .sec{padding:80px 0}
+    .grid-4,.who-grid,.facts,.faq,form{grid-template-columns:1fr}
+    .card{border-radius:2.2rem;padding:28px}
+    .banner{flex-direction:column;align-items:flex-start;padding:34px 28px}
+    .banner-left{flex-direction:column;align-items:flex-start}
+    .trainer-photo,.trainer-photo .ph{width:240px}
+    .quote{right:-20px;max-width:190px}
+    .form-card{padding:28px 22px;border-radius:2rem}
+    .foot-panel{grid-template-columns:1fr;padding:32px}
+    .float-icon{width:62px;height:62px;font-size:1.4rem}
+    .float-round{width:62px;height:62px;font-size:1.3rem}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Navigation principale">
+  <div class="nav-shell">
+    <a class="nav-logo" href="#top"><img src="https://digiinnovabenin.com/images/logo-digiinnova.png" alt="Digi Innova Bénin" width="140" height="34"></a>
+    <div class="nav-links">
+      <a href="#objectifs">Objectifs</a>
+      <a href="#programme">Programme</a>
+      <a href="#formatrice">Formatrice</a>
+      <a href="#infos">Infos pratiques</a>
+    </div>
+    <a class="btn-nav" href="#inscription">S'inscrire</a>
+  </div>
+</nav>
+
+<main id="top">
+  <section class="hero on-dark">
+    <div class="wrap">
+      <div>
+        <span class="badge badge-dark">Formation NoCode à Natitingou</span>
+        <h1>Créez sans<br><span class="grad-text">Coder</span><span class="dot">.</span></h1>
+        <p class="hero-lead">Même sans connaître le code, apprenez à créer vos propres applications, sites web et solutions numériques en 3 jours.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#inscription">Réserver ma place <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="btn btn-glass" href="#programme">Voir le programme</a>
+        </div>
+        <div class="hero-facts">
+          <span class="chip"><i class="fa-regular fa-calendar"></i> 22 – 24 février 2027</span>
+          <span class="chip"><i class="fa-solid fa-location-dot"></i> Siège Digi Innova, Natitingou</span>
+          <span class="chip"><i class="fa-solid fa-ticket"></i> 5 000 F</span>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="visual-frame">
+          <img src="assets/affiche.jpg" alt="Affiche de la formation NoCode avec Elfrida Yemadje, du 22 au 24 février 2027 au siège de Digi Innova Bénin à Natitingou." width="1080" height="1080">
+        </div>
+        <div class="float-icon" aria-hidden="true"><i class="fa-solid fa-code"></i></div>
+        <div class="float-stat">
+          <span class="ico"><i class="fa-solid fa-users"></i></span>
+          <span><small>Places disponibles</small><strong>15 seulement</strong></span>
+        </div>
+        <div class="float-round" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-light" id="objectifs">
+    <div class="wrap">
+      <div class="head-split">
+        <div>
+          <span class="badge badge-light">Ce que vous saurez faire</span>
+          <h2 class="sec-title">Des Projets<br><span class="grad-text">Concrets</span><span class="dot">.</span></h2>
+        </div>
+        <p class="sec-intro">Pas de théorie interminable : on construit ensemble, étape par étape, sur des cas réels de chez nous. Vous repartez avec vos propres projets en ligne.</p>
+      </div>
+      <div class="grid-4">
+        <article class="card"><div class="tile tile-navy"><i class="fa-solid fa-globe"></i></div><h3>Un site web</h3><p>Une vitrine claire pour présenter vos produits ou services, lisible sur n'importe quel téléphone.</p></article>
+        <article class="card"><div class="tile tile-orange"><i class="fa-solid fa-mobile-screen"></i></div><h3>Une application mobile</h3><p>Catalogue, commandes, suivi de clients ou de stock : une appli qui répond à un vrai besoin.</p></article>
+        <article class="card"><div class="tile tile-navy"><i class="fa-solid fa-gears"></i></div><h3>Des tâches automatisées</h3><p>Recevoir commandes et inscriptions directement dans un tableau, sans saisie à la main.</p></article>
+        <article class="card"><div class="tile tile-orange"><i class="fa-solid fa-robot"></i></div><h3>L'IA comme assistante</h3><p>Décrire votre idée en français et laisser l'intelligence artificielle construire avec vous.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="programme">
+    <div class="wrap">
+      <span class="badge badge-light">Le programme</span>
+      <h2 class="sec-title">3 Jours pour<br>Passer à l'<span class="grad-text">Action</span><span class="dot">.</span></h2>
+      <div class="grid-3">
+        <article class="card day">
+          <div class="day-top"><span class="day-label">Lundi 22 février</span><span class="day-num">01</span></div>
+          <h3>Comprendre le NoCode et créer son site</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle"></i>Ce qu'on peut construire sans coder, avec des outils gratuits</li>
+            <li><i class="fa-solid fa-circle"></i>Bien définir son projet : pour qui, pour quoi faire</li>
+            <li><i class="fa-solid fa-circle"></i>Créer les pages : accueil, services, contact</li>
+            <li><i class="fa-solid fa-circle"></i>Ajouter textes, images et bouton WhatsApp</li>
+          </ul>
+          <p class="day-out"><i class="fa-solid fa-circle-check"></i>Votre site vitrine en ligne</p>
+        </article>
+        <article class="card day dark">
+          <div class="day-top"><span class="day-label">Mardi 23 février</span><span class="day-num">02</span></div>
+          <h3>Construire une application et l'automatiser</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle"></i>Organiser ses données dans un tableau</li>
+            <li><i class="fa-solid fa-circle"></i>Transformer ce tableau en application mobile</li>
+            <li><i class="fa-solid fa-circle"></i>Créer des formulaires de commande ou d'inscription</li>
+            <li><i class="fa-solid fa-circle"></i>Automatiser les notifications et les suivis</li>
+          </ul>
+          <p class="day-out"><i class="fa-solid fa-circle-check"></i>Une application sur votre téléphone</p>
+        </article>
+        <article class="card day">
+          <div class="day-top"><span class="day-label">Mercredi 24 février</span><span class="day-num">03</span></div>
+          <h3>Créer avec l'IA et présenter son projet</h3>
+          <ul>
+            <li><i class="fa-solid fa-circle"></i>Décrire une idée à l'IA pour générer une page ou un outil</li>
+            <li><i class="fa-solid fa-circle"></i>Corriger, personnaliser et publier le résultat</li>
+            <li><i class="fa-solid fa-circle"></i>Finaliser son projet avec la formatrice</li>
+            <li><i class="fa-solid fa-circle"></i>Présentation des projets et attestations</li>
+          </ul>
+          <p class="day-out"><i class="fa-solid fa-circle-check"></i>Votre projet finalisé et une attestation</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-light" id="public">
+    <div class="wrap who">
+      <div>
+        <span class="badge badge-light">Pour qui ?</span>
+        <h2 class="sec-title">Faite pour<br><span class="grad-text">Vous</span><span class="dot">.</span></h2>
+        <p class="sec-intro">Aucune connaissance en programmation n'est demandée. Si vous savez utiliser WhatsApp et internet, vous avez le niveau.</p>
+        <div class="note">
+          <div class="tile tile-orange"><i class="fa-solid fa-laptop"></i></div>
+          <div><strong>Ce qu'il faut apporter</strong><p>Un ordinateur portable si vous en avez un (sinon, signalez-le à l'inscription), votre téléphone et une idée de projet, même vague.</p></div>
+        </div>
+      </div>
+      <div class="who-grid">
+        <article class="card"><div class="tile tile-navy"><i class="fa-solid fa-store"></i></div><h3>Entrepreneurs et commerçants</h3><p>Être visible en ligne et recevoir des commandes sans payer un développeur.</p></article>
+        <article class="card"><div class="tile tile-orange"><i class="fa-solid fa-graduation-cap"></i></div><h3>Étudiants et jeunes diplômés</h3><p>Une compétence recherchée et des projets concrets à montrer.</p></article>
+        <article class="card"><div class="tile tile-orange"><i class="fa-solid fa-people-group"></i></div><h3>Associations et structures</h3><p>Digitaliser les inscriptions, les suivis et la communication.</p></article>
+        <article class="card"><div class="tile tile-navy"><i class="fa-solid fa-lightbulb"></i></div><h3>Porteurs d'idées</h3><p>Tester une idée d'application rapidement avant d'investir.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-bottom:40px">
+    <div class="wrap">
+      <div class="banner">
+        <div class="banner-left">
+          <div class="tile"><i class="fa-solid fa-rocket"></i></div>
+          <div><h2>Seulement 15 places</h2><p>Les places sont attribuées dans l'ordre des inscriptions confirmées.</p></div>
+        </div>
+        <a class="btn btn-navy" href="#inscription">Réserver ma place</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="formatrice">
+    <div class="wrap trainer">
+      <div class="trainer-photo">
+        <div class="ph"><img src="assets/affiche.jpg" alt="Elfrida Yemadje" loading="lazy"></div>
+        <div class="quote">Apprendre en construisant, c'est la meilleure façon d'apprendre.</div>
+      </div>
+      <div>
+        <span class="badge badge-light">Votre formatrice</span>
+        <h2 class="sec-title">Elfrida<br><span class="grad-text">Yemadje</span><span class="dot">.</span></h2>
+        <p class="role">Développeuse full-stack, manager de Digi Innova Bénin</p>
+        <p class="bio">Développeuse web et IA basée à Natitingou, Elfrida conçoit des plateformes pour des entreprises et des structures au Bénin et au-delà. Elle accompagne les entrepreneurs et les jeunes de l'Atacora dans la prise en main des outils numériques.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-light" id="infos">
+    <div class="wrap">
+      <span class="badge badge-light">Infos pratiques</span>
+      <h2 class="sec-title">Tout ce qu'il<br>faut <span class="grad-text">Savoir</span><span class="dot">.</span></h2>
+      <div class="facts">
+        <div class="card"><small>Dates</small><strong>Du lundi 22 au mercredi 24 février 2027</strong></div>
+        <div class="card"><small>Lieu</small><strong>Siège Digi Innova Bénin, Natitingou</strong></div>
+        <div class="card"><small>Frais</small><strong>5 000 F CFA pour les 3 jours</strong></div>
+        <div class="card"><small>Places</small><strong>15 participants maximum</strong></div>
+      </div>
+      <div class="faq">
+        <details><summary>Je n'y connais rien en informatique, vais-je suivre ?</summary><p>Oui. La formation est pensée pour les débutants. Si vous savez utiliser WhatsApp et naviguer sur internet, vous avez le niveau nécessaire.</p></details>
+        <details><summary>Je n'ai pas d'ordinateur portable, puis-je participer ?</summary><p>Oui, indiquez-le dans le formulaire. Nous vous dirons quelles solutions sont possibles avant le début de la formation.</p></details>
+        <details><summary>Comment payer les 5 000 F ?</summary><p>En ligne par Mobile Money au moment de l'inscription, via la page sécurisée FedaPay : votre place est réservée dès que le paiement est reçu. Vous pouvez aussi choisir de payer sur place ; l'équipe vous contacte alors sur WhatsApp.</p></details>
+        <details><summary>Est-ce que je reçois une attestation ?</summary><p>Oui, une attestation de participation est remise à la fin des 3 jours à chaque participant.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec signup" id="inscription">
+    <div class="wrap">
+      <div>
+        <span class="badge badge-light">Inscription</span>
+        <h2 class="sec-title">Réservez<br>votre <span class="grad-text">Place</span><span class="dot">.</span></h2>
+        <ul class="steps">
+          <li><span class="tile tile-navy">1</span><div><strong>Remplissez le formulaire</strong><span>Cela prend moins de 2 minutes.</span></div></li>
+          <li><span class="tile tile-orange">2</span><div><strong>Réglez les 5 000 F</strong><span>Par Mobile Money sur la page sécurisée FedaPay, ou sur place.</span></div></li>
+          <li><span class="tile tile-navy">3</span><div><strong>Recevez votre confirmation</strong><span>Votre place est réservée dès le paiement.</span></div></li>
+        </ul>
+        <div class="contact-line">
+          <span class="tile"><i class="fa-brands fa-whatsapp"></i></span>
+          <span>Une question ? <a href="tel:+2290160767698">+229 01 60 76 76 98</a></span>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <div class="bar"></div>
+        <h3>Formulaire d'inscription</h3>
+        <p class="sub">Formation NoCode, 22 – 24 février 2027, Natitingou.</p>
+        <form id="form" novalidate>
+          <div class="field">
+            <label class="lbl" for="nom">Nom</label>
+            <input id="nom" name="nom" autocomplete="family-name" placeholder="Ex : Kouassi" required>
+            <span class="err">Indiquez votre nom.</span>
+          </div>
+          <div class="field">
+            <label class="lbl" for="prenom">Prénom(s)</label>
+            <input id="prenom" name="prenom" autocomplete="given-name" placeholder="Ex : Mensah" required>
+            <span class="err">Indiquez votre prénom.</span>
+          </div>
+          <div class="field">
+            <label class="lbl" for="tel">Numéro WhatsApp</label>
+            <input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="01 XX XX XX XX" required>
+            <span class="err">Entrez un numéro valide (au moins 8 chiffres).</span>
+          </div>
+          <div class="field">
+            <label class="lbl" for="email">E-mail <span class="opt">(facultatif)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com">
+            <span class="err">Cette adresse e-mail n'est pas valide.</span>
+          </div>
+          <div class="field">
+            <label class="lbl" for="ville">Ville</label>
+            <input id="ville" name="ville" autocomplete="address-level2" value="Natitingou" required>
+            <span class="err">Indiquez votre ville.</span>
+          </div>
+          <div class="field">
+            <label class="lbl" for="profil">Vous êtes</label>
+            <select id="profil" name="profil" required>
+              <option value="">Choisir…</option>
+              <option>Entrepreneur / commerçant</option>
+              <option>Étudiant</option>
+              <option>Salarié</option>
+              <option>Membre d'une association / ONG</option>
+              <option>En recherche d'emploi</option>
+              <option>Autre</option>
+            </select>
+            <span class="err">Choisissez votre profil.</span>
+          </div>
+          <fieldset class="field full">
+            <legend class="lbl" style="margin-bottom:10px">Avez-vous un ordinateur portable ?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="ordi" value="Oui" checked><span>Oui</span></label>
+              <label class="choice"><input type="radio" name="ordi" value="Non"><span>Non</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="field full">
+            <legend class="lbl" style="margin-bottom:10px">Votre niveau en informatique</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="niveau" value="Débutant" checked><span>Débutant</span></label>
+              <label class="choice"><input type="radio" name="niveau" value="Intermédiaire"><span>Intermédiaire</span></label>
+              <label class="choice"><input type="radio" name="niveau" value="À l'aise"><span>À l'aise</span></label>
+            </div>
+          </fieldset>
+          <div class="field full">
+            <label class="lbl" for="projet">Votre projet <span class="opt">(facultatif)</span></label>
+            <textarea id="projet" name="projet" placeholder="Ex : un site pour ma boutique, une appli de commandes pour mon restaurant…"></textarea>
+          </div>
+          <div class="field full">
+            <label class="consent"><input type="checkbox" id="consent" name="consent" required> J'accepte d'être contacté(e) par Digi Innova Bénin au sujet de cette formation.</label>
+            <span class="err">Cochez cette case pour continuer.</span>
+          </div>
+          <button class="btn btn-primary submit" type="submit" id="payer">Payer 5 000 F et réserver <i class="fa-solid fa-arrow-right"></i></button>
+          <p class="secure"><i class="fa-solid fa-lock"></i>Paiement sécurisé par FedaPay</p>
+          <p class="pay-err" id="payErr" role="alert" hidden>Le paiement en ligne n'a pas pu s'ouvrir. Réessayez, ou choisissez « Payer sur place » ci-dessous.</p>
+          <button class="btn btn-outline" type="submit" id="surplace">Payer sur place <i class="fa-brands fa-whatsapp"></i></button>
+          <div class="success" id="success" role="status" aria-live="polite">
+            <strong>Inscription prête à être envoyée</strong>
+            Si WhatsApp ne s'est pas ouvert, <a id="waFallback" href="#" target="_blank" rel="noopener">appuyez ici pour envoyer votre inscription</a>. L'équipe vous recontactera pour confirmer votre place.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-panel">
+      <div>
+        <div class="foot-brand">
+          <span class="lg"><img src="https://digiinnovabenin.com/images/logo-digiinnova.png" alt="" width="40" height="40"></span>
+          <span><strong>Digi Innova Bénin</strong><span>Cabinet de Solutions Digitales</span></span>
+        </div>
+        <p>Digi Innova Bénin catalyse le talent numérique, l'innovation technologique et l'entrepreneuriat au Bénin.</p>
+      </div>
+      <div>
+        <h4>Écosystème</h4>
+        <ul>
+          <li><a href="https://digiinnovabenin.com">Accueil</a></li>
+          <li><a href="https://digiinnovabenin.com/formations">Formations</a></li>
+          <li><a href="https://digiinnovabenin.com/services">Services Digitaux</a></li>
+          <li><a href="https://digiinnovabenin.com/coworking">Coworking</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> <a href="tel:+2290160767698">+229 01 60 76 76 98</a></li>
+          <li><i class="fa-solid fa-envelope"></i> <a href="mailto:digi.innovabenin@gmail.com">digi.innovabenin@gmail.com</a></li>
+          <li><i class="fa-solid fa-location-dot"></i> Natitingou, Bénin</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2027 Digi Innova Bénin. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<script>
+  /* ===== CONFIGURATION =====
+     WHATSAPP : numéro qui reçoit les inscriptions (format international, sans + ni espaces).
+     SHEET_URL : facultatif. URL d'un script Google Apps Script (ou Formspree) pour
+                 enregistrer aussi chaque inscription dans un tableau. Laisser vide sinon. */
+  const WHATSAPP = "2290160767698";
+  const SHEET_URL = "";
+
+  const form = document.getElementById("form");
+  const success = document.getElementById("success");
+  const payer = document.getElementById("payer");
+  const payErr = document.getElementById("payErr");
+  const surplace = document.getElementById("surplace");
+
+  // Réactive les boutons si l'on revient en arrière depuis la page de paiement.
+  window.addEventListener("pageshow", () => { payer.disabled = surplace.disabled = false; });
+
+  function validate(){
+    let firstBad = null;
+    const check = (id, test) => {
+      const el = document.getElementById(id);
+      const bad = !test(el);
+      el.closest(".field").classList.toggle("invalid", bad);
+      if (bad && !firstBad) firstBad = el;
+    };
+    check("nom", el => el.value.trim().length > 1);
+    check("prenom", el => el.value.trim().length > 1);
+    check("tel", el => el.value.replace(/\D/g,"").length >= 8);
+    check("email", el => !el.value.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
+    check("ville", el => el.value.trim().length > 1);
+    check("profil", el => el.value !== "");
+    check("consent", el => el.checked);
+    if (firstBad) firstBad.focus();
+    return !firstBad;
+  }
+
+  form.addEventListener("input", e => {
+    const f = e.target.closest(".field");
+    if (f) f.classList.remove("invalid");
+  });
+
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!validate()) return;
+    const enLigne = e.submitter !== surplace;
+    payErr.hidden = true;
+    success.classList.remove("show");
+    const d = Object.fromEntries(new FormData(form).entries());
+    const msg =
+`Bonjour Digi Innova, je souhaite m'inscrire à la *Formation NoCode* (22-24 février 2027).
+
+*Nom :* ${d.nom.trim().toUpperCase()}
+*Prénom(s) :* ${d.prenom.trim()}
+*WhatsApp :* ${d.tel.trim()}
+*E-mail :* ${d.email.trim() || "-"}
+*Ville :* ${d.ville.trim()}
+*Profil :* ${d.profil}
+*Ordinateur portable :* ${d.ordi}
+*Niveau :* ${d.niveau}
+*Projet :* ${d.projet.trim() || "-"}`;
+    const waUrl = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg + "\n*Paiement :* sur place")}`;
+    document.getElementById("waFallback").href = waUrl;
+    if (enLigne) payer.disabled = surplace.disabled = true;
+    if (SHEET_URL) {
+      try {
+        await fetch(SHEET_URL, { method:"POST", mode:"no-cors",
+          headers:{ "Content-Type":"text/plain;charset=utf-8" },
+          body: JSON.stringify({ ...d, paiement: enLigne ? "en ligne (à vérifier)" : "sur place", date: new Date().toISOString() }) });
+      } catch (_) {}
+    }
+    if (enLigne) {
+      try {
+        const r = await fetch("/api/paiement", { method:"POST",
+          headers:{ "Content-Type":"application/json" }, body: JSON.stringify(d) });
+        if (!r.ok) throw new Error("paiement " + r.status);
+        const { url } = await r.json();
+        try { sessionStorage.setItem("inscription", msg); } catch (_) {} // repris par merci.html
+        location.href = url;
+      } catch (err) {
+        console.error(err);
+        payErr.hidden = false;
+        payer.disabled = surplace.disabled = false;
+      }
+      return;
+    }
+    success.classList.add("show");
+    window.open(waUrl, "_blank", "noopener");
+  });
+</script>
+</body>
+</html>

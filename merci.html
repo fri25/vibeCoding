@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Votre paiement | Formation NoCode</title>
+<link rel="icon" href="https://digiinnovabenin.com/images/logo-digiinnova.png">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0}
+  body{font-family:"Instrument Sans",system-ui,sans-serif;background:#F9FAFB;color:#6B6890;line-height:1.6;min-height:100vh;display:grid;place-items:center;padding:24px}
+  main{background:#fff;max-width:540px;width:100%;border-radius:2.5rem;padding:44px 36px;box-shadow:0 40px 100px -20px rgba(16,5,109,.14)}
+  img{height:34px;width:auto;margin-bottom:32px}
+  h1{color:#10056D;font-size:2rem;line-height:1.1;letter-spacing:-.03em;margin-bottom:14px}
+  a.btn{display:block;text-align:center;margin-top:26px;padding:18px;border-radius:1rem;font-weight:700;text-decoration:none;color:#fff;background:#10056D}
+  a.btn:focus-visible{outline:3px solid #FE6100;outline-offset:3px}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <img src="https://digiinnovabenin.com/images/logo-digiinnova.png" alt="Digi Innova Bénin">
+  <div role="status" aria-live="polite">
+    <h1 id="titre">Vérification du paiement…</h1>
+    <p id="texte">Cela prend quelques secondes. Ne fermez pas cette page.</p>
+  </div>
+  <a class="btn" id="action" href="/" hidden></a>
+</main>
+<script>
+  const WHATSAPP = "2290160767698";
+  const id = new URLSearchParams(location.search).get("id");
+  const wa = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+
+  function afficher(titre, texte, bouton, lien){
+    document.getElementById("titre").textContent = titre;
+    document.getElementById("texte").textContent = texte;
+    const a = document.getElementById("action");
+    a.textContent = bouton; a.href = lien; a.hidden = false;
+  }
+
+  async function verifier(essai = 1){
+    let d = null, code = 0;
+    try {
+      const r = await fetch("/api/verifier?id=" + encodeURIComponent(id || ""));
+      code = r.status;
+      if (r.ok) d = await r.json();
+    } catch (_) {}
+
+    if (d && d.paye) {
+      let inscription = "";
+      try { inscription = sessionStorage.getItem("inscription") || ""; } catch (_) {}
+      const debut = inscription || "Bonjour Digi Innova, je me suis inscrit(e) à la *Formation NoCode* (22-24 février 2027).";
+      return afficher("Paiement reçu, votre place est réservée.",
+        `Référence : ${d.reference}. Rendez-vous du 22 au 24 février 2027 au siège de Digi Innova Bénin, à Natitingou.`,
+        "Envoyer ma confirmation sur WhatsApp",
+        wa(`${debut}\n\n*Paiement :* 5 000 F réglés en ligne\n*Référence :* ${d.reference}`));
+    }
+    if (code === 400 || code === 404)
+      return afficher("Paiement introuvable.", "Ce lien ne correspond à aucun paiement pour cette formation.", "Retour à l'inscription", "/#inscription");
+    if (d && d.statut !== "pending")
+      return afficher("Le paiement n'a pas abouti.", "Votre place n'est pas encore réservée. Vous pouvez réessayer ou choisir de payer sur place.", "Réessayer", "/#inscription");
+    if (essai < 10) return setTimeout(verifier, 4000, essai + 1);
+    afficher("Paiement pas encore confirmé.",
+      "Si vous avez été débité(e), ne payez pas une deuxième fois. Écrivez-nous et nous vérifierons.",
+      "Nous écrire sur WhatsApp", wa(`Bonjour Digi Innova, mon paiement pour la Formation NoCode n'est pas encore confirmé. Numéro de transaction : ${id}`));
+  }
+  verifier();
+</script>
+</body>
+</html>
