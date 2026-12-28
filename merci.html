@@ -54,7 +54,7 @@
       return afficher("Paiement reçu, votre place est réservée.",
         `Référence : ${d.reference}. Rendez-vous du 22 au 24 février 2027 au siège de Digi Innova Bénin, à Natitingou.`,
         "Envoyer ma confirmation sur WhatsApp",
-        wa(`${debut}\n\n*Paiement :* 5 000 F réglés en ligne\n*Référence :* ${d.reference}`));
+        wa(`${debut}\n\n*Paiement :* 15 000 F réglés en ligne\n*Référence :* ${d.reference}`));
     }
     if (code === 400 || code === 404)
       return afficher("Paiement introuvable.", "Ce lien ne correspond à aucun paiement pour cette formation.", "Retour à l'inscription", "/#inscription");
